@@ -2580,10 +2580,10 @@
             {
               "id": "dde55620-15b9-47ec-8c6d-a90a6ea51ce4",
               "content": "历史 精彩",
-              "completed": false,
+              "completed": true,
               "order": 11,
               "createdAt": 1798252295394,
-              "completedAt": null,
+              "completedAt": 1798253498644,
               "dueDate": "",
               "notes": "",
               "tags": [],
