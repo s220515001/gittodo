@@ -2592,10 +2592,10 @@
             {
               "id": "521035db-ac75-4aa5-ace5-a17f0fd11c64",
               "content": "语文 抄写",
-              "completed": false,
+              "completed": true,
               "order": 12,
               "createdAt": 1798268398386,
-              "completedAt": null,
+              "completedAt": 1798268400104,
               "dueDate": "",
               "notes": "",
               "tags": [],
