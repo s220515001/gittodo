@@ -2447,10 +2447,10 @@
             {
               "id": "e0db76c1-0126-48bd-beab-2bfa5909783c",
               "content": "英语 抄错题",
-              "completed": false,
+              "completed": true,
               "order": 2,
               "createdAt": 1798252260599,
-              "completedAt": null,
+              "completedAt": 1798335971190,
               "dueDate": "",
               "notes": "",
               "tags": [],
