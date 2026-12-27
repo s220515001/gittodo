@@ -2471,10 +2471,10 @@
             {
               "id": "9480cb5a-533b-4cf4-b873-a4bde8c07303",
               "content": "道法 练习",
-              "completed": false,
+              "completed": true,
               "order": 4,
               "createdAt": 1795237739263,
-              "completedAt": null,
+              "completedAt": 1798330939248,
               "dueDate": "",
               "notes": "",
               "tags": [],
