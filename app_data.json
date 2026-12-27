@@ -2396,10 +2396,34 @@
           "createdAt": 1795237665558,
           "tasks": [
             {
+              "id": "f0cd4af9-61c6-4a9f-b4ab-77c610f36a83",
+              "content": "语文 作文",
+              "completed": false,
+              "order": 0,
+              "createdAt": 1798252247562,
+              "completedAt": null,
+              "dueDate": "",
+              "notes": "",
+              "tags": [],
+              "subtasks": []
+            },
+            {
+              "id": "9a2fe941-8c78-4ac6-92f0-0890d3e960d7",
+              "content": "英语 资料",
+              "completed": false,
+              "order": 1,
+              "createdAt": 1798334244690,
+              "completedAt": null,
+              "dueDate": "",
+              "notes": "",
+              "tags": [],
+              "subtasks": []
+            },
+            {
               "id": "cac1d4e6-3a37-4e47-aaf5-2536f35fc85f",
               "content": "数学 试卷",
               "completed": true,
-              "order": 0,
+              "order": 2,
               "createdAt": 1795237696539,
               "completedAt": 1798338632444,
               "dueDate": "",
@@ -2431,30 +2455,6 @@
                   "order": 3
                 }
               ]
-            },
-            {
-              "id": "f0cd4af9-61c6-4a9f-b4ab-77c610f36a83",
-              "content": "语文 作文",
-              "completed": false,
-              "order": 1,
-              "createdAt": 1798252247562,
-              "completedAt": null,
-              "dueDate": "",
-              "notes": "",
-              "tags": [],
-              "subtasks": []
-            },
-            {
-              "id": "9a2fe941-8c78-4ac6-92f0-0890d3e960d7",
-              "content": "英语 资料",
-              "completed": false,
-              "order": 2,
-              "createdAt": 1798334244690,
-              "completedAt": null,
-              "dueDate": "",
-              "notes": "",
-              "tags": [],
-              "subtasks": []
             },
             {
               "id": "e0db76c1-0126-48bd-beab-2bfa5909783c",
