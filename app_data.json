@@ -2398,10 +2398,10 @@
             {
               "id": "61570411-4134-4584-8d44-4f6512752725",
               "content": "语文 试卷",
-              "completed": false,
+              "completed": true,
               "order": 0,
               "createdAt": 1795237679463,
-              "completedAt": null,
+              "completedAt": 1798329986228,
               "dueDate": "",
               "notes": "",
               "tags": [],
@@ -2409,25 +2409,25 @@
                 {
                   "id": "96b47814-6a3b-4757-aa08-71a874c2db22",
                   "content": "第1页",
-                  "completed": false,
+                  "completed": true,
                   "order": 0
                 },
                 {
                   "id": "0b31939f-33df-4222-bf4a-c9eb67fcaa3a",
                   "content": "第2页",
-                  "completed": false,
+                  "completed": true,
                   "order": 1
                 },
                 {
                   "id": "16f4c04c-2eea-4be6-b0e8-24c92995852f",
                   "content": "第3页",
-                  "completed": false,
+                  "completed": true,
                   "order": 2
                 },
                 {
                   "id": "ee3212c2-798a-4f4c-9901-62d94a3883f6",
                   "content": "第4页",
-                  "completed": false,
+                  "completed": true,
                   "order": 3
                 }
               ]
