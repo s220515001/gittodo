@@ -2636,10 +2636,10 @@
             {
               "id": "94ea1c9e-4e2a-4f7e-bd55-55ea560d01f2",
               "content": "英语抄错题",
-              "completed": false,
+              "completed": true,
               "order": 1,
               "createdAt": 1798844373295,
-              "completedAt": null,
+              "completedAt": 1798881678407,
               "dueDate": "",
               "notes": "",
               "tags": [],
