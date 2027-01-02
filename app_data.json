@@ -2624,10 +2624,10 @@
             {
               "id": "6d343988-5fb2-4eec-a294-e04a2fadf9b8",
               "content": "语文试卷",
-              "completed": false,
+              "completed": true,
               "order": 0,
               "createdAt": 1798844327932,
-              "completedAt": null,
+              "completedAt": 1798856640843,
               "dueDate": "",
               "notes": "",
               "tags": [],
