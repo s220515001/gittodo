@@ -2636,10 +2636,10 @@
             {
               "id": "9621bc36-7af4-491e-b099-f1e045ebae84",
               "content": "英语预默",
-              "completed": false,
+              "completed": true,
               "order": 1,
               "createdAt": 1798844471459,
-              "completedAt": null,
+              "completedAt": 1798884367877,
               "dueDate": "",
               "notes": "",
               "tags": [],
